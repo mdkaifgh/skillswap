@@ -1,11 +1,11 @@
 import React, { useState } from 'react';
-import { CampusGearProvider } from './context/CampusGearContext';
+import { SkillSwapProvider } from './context/SkillSwapContext';
 import { AppShell, type NavTab } from './components/layout/AppShell';
 import { ToastContainer } from './components/ui/ToastContainer';
 import { DashboardView } from './components/dashboard/DashboardView';
-import { MarketplaceView } from './components/marketplace/MarketplaceView';
-import { MyRentalsView } from './components/rentals/MyRentalsView';
-import { OwnerDeskView } from './components/owner/OwnerDeskView';
+import { ExploreSkillsView } from './components/marketplace/ExploreSkillsView';
+import { MyLearningView } from './components/learning/MyLearningView';
+import { MentorDeskView } from './components/mentor/MentorDeskView';
 import { CreditWalletView } from './components/wallet/CreditWalletView';
 import { LeaderboardView } from './components/leaderboard/LeaderboardView';
 import { MyProfileView } from './components/profile/MyProfileView';
@@ -16,9 +16,9 @@ const AppContent: React.FC = () => {
   return (
     <AppShell activeTab={activeTab} onSelectTab={setActiveTab}>
       {activeTab === 'dashboard' && <DashboardView onNavigate={setActiveTab} />}
-      {activeTab === 'marketplace' && <MarketplaceView />}
-      {activeTab === 'rentals' && <MyRentalsView />}
-      {activeTab === 'owner' && <OwnerDeskView />}
+      {activeTab === 'explore' && <ExploreSkillsView />}
+      {activeTab === 'learning' && <MyLearningView />}
+      {activeTab === 'mentor' && <MentorDeskView />}
       {activeTab === 'wallet' && <CreditWalletView />}
       {activeTab === 'leaderboard' && <LeaderboardView />}
       {activeTab === 'profile' && <MyProfileView />}
@@ -29,9 +29,9 @@ const AppContent: React.FC = () => {
 
 export function App() {
   return (
-    <CampusGearProvider>
+    <SkillSwapProvider>
       <AppContent />
-    </CampusGearProvider>
+    </SkillSwapProvider>
   );
 }
 

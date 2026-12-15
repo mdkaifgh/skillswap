@@ -1,9 +1,9 @@
 import React from 'react';
 import { CheckCircle2, AlertCircle, Info, X } from 'lucide-react';
-import { useCampusGear } from '../../context/CampusGearContext';
+import { useSkillSwap } from '../../context/SkillSwapContext';
 
 export const ToastContainer: React.FC = () => {
-  const { toasts, dismissToast } = useCampusGear();
+  const { toasts, dismissToast } = useSkillSwap();
 
   if (toasts.length === 0) return null;
 
@@ -22,14 +22,14 @@ export const ToastContainer: React.FC = () => {
             ? 'border-emerald-500/30 bg-emerald-500/10 dark:bg-[#0D1626]/95'
             : toast.type === 'error'
               ? 'border-rose-500/30 bg-rose-500/10 dark:bg-[#0D1626]/95'
-              : 'border-blue-500/30 bg-blue-500/10 dark:bg-[#0D1626]/95';
+              : 'border-violet-500/30 bg-violet-500/10 dark:bg-[#0D1626]/95';
 
         const iconClass =
           toast.type === 'success'
             ? 'text-emerald-500'
             : toast.type === 'error'
               ? 'text-rose-500'
-              : 'text-blue-500';
+              : 'text-violet-500';
 
         return (
           <div
