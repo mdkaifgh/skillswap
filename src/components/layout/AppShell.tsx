@@ -102,7 +102,7 @@ export const AppShell: React.FC<AppShellProps> = ({ activeTab, onSelectTab, chil
                 SkillSwap
               </h1>
               <p className="text-[11px] text-slate-500 dark:text-slate-400 mt-1">
-                Student Knowledge Network
+                2601030147
               </p>
             </div>
           </div>
