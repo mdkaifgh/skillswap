@@ -446,6 +446,6 @@ export function createSeedState(baseNow: Date = new Date()): AppState {
     bookings,
     ledger,
     activeMemberId: 'mem-aarav',
-    participantRollNumber: '',
+    participantRollNumber: '2601030147',
   };
 }
