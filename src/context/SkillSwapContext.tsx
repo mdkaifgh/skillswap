@@ -45,7 +45,10 @@ function loadInitialState(): AppState {
     if (raw) {
       const parsed = JSON.parse(raw) as AppState;
       if (parsed && Array.isArray(parsed.members) && Array.isArray(parsed.offers)) {
-        return parsed;
+        return {
+          ...parsed,
+          participantRollNumber: parsed.participantRollNumber || '2601030147',
+        };
       }
     }
   } catch {
